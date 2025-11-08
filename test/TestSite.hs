@@ -26,7 +26,7 @@ module TestSite (
 ) where
 
 import Control.Monad                (when)
-import Data.Text
+import Data.Text                    (Text)
 import Database.Persist.Sqlite
 import Network.HTTP.Client.Conduit  (Manager)
 import Yesod
